@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Portfolio of S. Dharshini — Critical Care Technology graduate and Medical Coding Aspirant.">
+<title>S. Dharshini | Medical Coding Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#172b4d;--muted:#60718a;--blue:#2463eb;--pale:#edf4ff;--line:#e4eaf2;--white:#fff;--bg:#f7f9fc;--teal:#1b9a91}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.65}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font:800 1.15rem Manrope,sans-serif;letter-spacing:-.04em}.brand span{color:var(--blue)}
+.navlinks{display:flex;gap:28px;font-size:.9rem;color:var(--muted)}.navlinks a:hover{color:var(--blue)}
+.menu{display:none;border:0;background:none;font-size:1.5rem;color:var(--ink)}
+.hero{padding:76px 0 66px;background:linear-gradient(115deg,#f2f7ff 0%,#fff 58%,#edf8f7 100%);overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:56px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--blue);background:#e7efff;border-radius:99px;padding:7px 13px;font-size:.78rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+.dot{width:7px;height:7px;background:var(--teal);border-radius:50%}
+h1{font:800 clamp(2.6rem,5vw,4.7rem)/1.08 Manrope,sans-serif;letter-spacing:-.065em;margin:22px 0 18px}
+h1 span{color:var(--blue)}.intro{font-size:1.08rem;color:var(--muted);max-width:590px}
+.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:10px;font-weight:700;font-size:.92rem;transition:.2s}
+.primary{background:var(--blue);color:white;box-shadow:0 9px 22px #2463eb30}.primary:hover{transform:translateY(-2px);background:#174fc8}
+.secondary{background:white;border:1px solid var(--line)}.secondary:hover{border-color:var(--blue);color:var(--blue)}
+.hero-photo{position:relative}.hero-photo img{width:100%;height:440px;object-fit:cover;border-radius:26px;box-shadow:0 24px 60px #19345b20}
+.photo-tag{position:absolute;left:-22px;bottom:24px;background:white;padding:15px 19px;border-radius:14px;box-shadow:0 12px 35px #19345b20;font-size:.88rem;font-weight:700}
+.photo-tag small{display:block;color:var(--muted);font-weight:500}
+section{padding:76px 0}.section-head{max-width:680px;margin-bottom:34px}.kicker{color:var(--blue);font-weight:800;font-size:.78rem;letter-spacing:.13em;text-transform:uppercase}
+h2{font:800 clamp(1.9rem,3vw,2.65rem)/1.2 Manrope,sans-serif;letter-spacing:-.045em;margin:8px 0 12px}.section-head p{color:var(--muted);margin:0}
+.about-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:42px;align-items:center}.about-img img{width:100%;height:370px;object-fit:cover;border-radius:22px}
+.about-copy p{color:var(--muted)}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:24px}
+.stat{background:white;border:1px solid var(--line);padding:16px;border-radius:13px}.stat strong{display:block;font:800 1.55rem Manrope;color:var(--blue)}.stat span{font-size:.8rem;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;border:1px solid var(--line);border-radius:17px;padding:23px;box-shadow:0 8px 26px #1a355b08}
+.icon{width:43px;height:43px;border-radius:12px;background:var(--pale);display:grid;place-items:center;font-size:1.25rem;margin-bottom:15px}
+.card h3{font:700 1.05rem Manrope;margin:0 0 9px}.card p{margin:0;color:var(--muted);font-size:.91rem}
+.experience{display:grid;grid-template-columns:1fr 1fr;gap:24px}.exp-card{background:white;border:1px solid var(--line);border-radius:18px;padding:26px}
+.exp-top{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}.exp-top h3{margin:0;font:700 1.1rem Manrope}.pill{font-size:.76rem;color:var(--blue);background:var(--pale);padding:5px 10px;border-radius:99px;font-weight:700}
+.exp-meta{color:var(--muted);font-size:.88rem;margin:5px 0 16px}.exp-card ul{padding-left:19px;margin:0;color:var(--muted);font-size:.92rem}.exp-card li{margin:7px 0}
+.skills{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.skillbox{background:white;border:1px solid var(--line);border-radius:17px;padding:23px}.skillbox h3{font:700 1rem Manrope;margin:0 0 15px}.tags{display:flex;flex-wrap:wrap;gap:8px}.tag{padding:7px 11px;border-radius:8px;background:#f1f5fb;color:#425570;font-size:.82rem;font-weight:600}
+.training{background:linear-gradient(120deg,#132e58,#1c4c91);color:white}.training .kicker{color:#a9c7ff}.training .section-head p{color:#d1def1}
+.training-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.training-card{border:1px solid #ffffff35;background:#ffffff0d;border-radius:16px;padding:22px}.training-card h3{margin:0 0 8px;font:700 1rem Manrope}.training-card p{margin:0;color:#d1def1;font-size:.92rem}
+.education{display:grid;grid-template-columns:1fr 1fr;gap:20px}.edu-card{background:white;border:1px solid var(--line);border-radius:16px;padding:22px}.edu-card h3{font:700 1rem Manrope;margin:0 0 6px}.edu-card p{margin:0;color:var(--muted);font-size:.9rem}
+.contact{background:#eef4ff}.contact-panel{background:white;border:1px solid var(--line);border-radius:22px;padding:36px;display:flex;align-items:center;justify-content:space-between;gap:25px}
+.contact-panel p{color:var(--muted);margin:7px 0 0}.contact-links{display:flex;flex-direction:column;gap:10px;font-weight:700}.contact-links a{color:var(--blue)}
+footer{padding:24px 0;color:var(--muted);font-size:.84rem}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.note{font-size:.8rem;color:var(--muted);margin-top:14px}
+@media(max-width:820px){.hero-grid,.about-grid,.experience{grid-template-columns:1fr}.hero{padding:52px 0}.hero-photo{max-width:560px}.hero-photo img{height:340px}.photo-tag{left:12px}.cards{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.navlinks{display:none;position:absolute;top:72px;left:0;right:0;background:white;padding:18px 5%;border-bottom:1px solid var(--line);flex-direction:column;gap:13px}.navlinks.open{display:flex}.menu{display:block}.cards,.skills,.training-grid,.education{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.contact-panel{align-items:flex-start;flex-direction:column;padding:25px}.hero-photo img{height:290px}section{padding:58px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand" href="#home">S. <span>Dharshini</span></a>
+<div class="navlinks" id="navlinks"><a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#training">Coding Preparation</a><a href="#contact">Contact</a></div>
+<button class="menu" aria-label="Toggle navigation" onclick="document.getElementById('navlinks').classList.toggle('open')">☰</button>
+</nav></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+<div><span class="eyebrow"><i class="dot"></i> Medical Coding Aspirant</span>
+<h1>Clinical experience.<br><span>Precision in every detail.</span></h1>
+<p class="intro">I’m S. Dharshini, a B.Sc. Critical Care Technology graduate with two years of ICU experience, now building my path in medical coding.</p>
+<div class="actions"><a class="btn primary" href="#contact">Get in touch ↗</a><a class="btn secondary" href="#experience">Explore my experience</a></div>
+</div>
+<div class="hero-photo"><img src="https://images.unsplash.com/photo-1559757175-0eb30cd8c063?auto=format&fit=crop&w=1100&q=85" alt="Healthcare professional reviewing clinical information"><div class="photo-tag">2 years of clinical experience<small>Critical Care Technology</small></div></div>
+</div></section>
+
+<section id="about"><div class="wrap about-grid">
+<div class="about-img"><img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=900&q=85" alt="Medical professional working with patient records"></div>
+<div class="about-copy"><span class="kicker">About me</span><h2>From critical care to medical coding</h2>
+<p>I have worked as a Critical Care Technologist at Lotus Multi Speciality Hospital, Erode, supporting care activities across major ICU departments. My clinical exposure includes patient monitoring, vital-sign recording, ventilator monitoring, ECG, sample collection, assisting with clinical procedures, and maintaining patient charts.</p>
+<p>Working with patient histories, discharge summaries, ICU records, laboratory reports and diagnostic reports has helped me understand clinical documentation and the importance of accurate medical information. I’m currently preparing independently for CPC and strengthening my knowledge of medical coding systems.</p>
+<div class="stats"><div class="stat"><strong>2 yrs</strong><span>Clinical experience</span></div><div class="stat"><strong>2024</strong><span>Graduation year</span></div><div class="stat"><strong>3</strong><span>Coding systems studied</span></div></div>
+</div></div></section>
+
+<section id="experience" style="background:#fff"><div class="wrap">
+<div class="section-head"><span class="kicker">Professional background</span><h2>Clinical experience</h2><p>Hands-on experience supporting critical-care teams and working with clinical records in a multispecialty hospital environment.</p></div>
+<div class="experience"><article class="exp-card"><div class="exp-top"><h3>Critical Care Technologist</h3><span class="pill">2 years</span></div><div class="exp-meta">Lotus Multi Speciality Hospital · Erode</div><ul>
+<li>Supported patient-care activities across major ICU departments.</li><li>Monitored patients and recorded vital signs, communicating relevant changes to the clinical team.</li><li>Assisted with ventilator monitoring and routine bedside care in coordination with doctors and nurses.</li><li>Performed ECG procedures and supported sample collection.</li><li>Assisted healthcare professionals during clinical procedures and routine critical-care activities.</li><li>Maintained patient charts and ICU records while following hospital protocols.</li></ul></article>
+<article class="exp-card"><div class="exp-top"><h3>Medical Records & Documentation</h3><span class="pill">Clinical exposure</span></div><div class="exp-meta">Patient documentation and reporting</div><ul>
+<li>Worked with patient histories, discharge summaries and ICU patient records.</li><li>Handled laboratory and diagnostic reports as part of clinical workflows.</li><li>Reviewed documentation containing diagnoses, treatment plans, procedures and medical terminology.</li><li>Understands the importance of accuracy, completeness and confidentiality in healthcare records.</li></ul></article></div>
+</div></section>
+
+<section id="skills"><div class="wrap"><div class="section-head"><span class="kicker">Capabilities</span><h2>Skills & knowledge</h2><p>A combination of clinical familiarity, foundational coding knowledge and everyday healthcare technology.</p></div>
+<div class="skills">
+<div class="skillbox"><h3>Medical coding</h3><div class="tags"><span class="tag">ICD-10-CM · Basic</span><span class="tag">CPT · Basic</span><span class="tag">HCPCS Level II · Basic</span><span class="tag">ICD-10-CM guidelines</span><span class="tag">CPT guidelines</span><span class="tag">Case-based code practice</span></div></div>
+<div class="skillbox"><h3>Clinical documentation</h3><div class="tags"><span class="tag">Patient histories</span><span class="tag">Discharge summaries</span><span class="tag">ICU charts</span><span class="tag">Laboratory reports</span><span class="tag">Diagnostic reports</span><span class="tag">Treatment documentation</span></div></div>
+<div class="skillbox"><h3>Clinical & technical</h3><div class="tags"><span class="tag">Patient monitoring</span><span class="tag">Vital-sign recording</span><span class="tag">Ventilator monitoring</span><span class="tag">ECG</span><span class="tag">Sample collection</span><span class="tag">Procedure assistance</span></div></div>
+<div class="skillbox"><h3>Computer & professional</h3><div class="tags"><span class="tag">MS Word</span><span class="tag">MS Excel</span><span class="tag">HIS</span><span class="tag">EMR</span><span class="tag">Attention to detail</span><span class="tag">Accuracy</span><span class="tag">Confidentiality</span><span class="tag">Teamwork</span></div></div>
+</div></div></section>
+
+<section class="training" id="training"><div class="wrap"><div class="section-head"><span class="kicker">Learning journey</span><h2>Medical coding preparation</h2><p>Currently developing foundational knowledge and practical familiarity through independent CPC preparation.</p></div>
+<div class="training-grid"><article class="training-card"><h3>Code sets</h3><p>Basic knowledge of ICD-10-CM, CPT and HCPCS Level II coding systems.</p></article>
+<article class="training-card"><h3>Coding guidelines</h3><p>Studied ICD-10-CM and CPT coding guidelines as part of CPC preparation.</p></article>
+<article class="training-card"><h3>Case-based practice</h3><p>Practised identifying documented diagnoses and selecting relevant diagnosis and procedure codes in case-based exercises.</p></article>
+<article class="training-card"><h3>Mock tests</h3><p>Completed medical coding practice tests and mock tests with good accuracy.</p></article></div>
+<p class="note" style="color:#d1def1">CPC preparation is currently self-directed. No CPC certification has been obtained.</p>
+</div></section>
+
+<section id="education"><div class="wrap"><div class="section-head"><span class="kicker">Academic background</span><h2>Education & languages</h2></div>
+<div class="education"><article class="edu-card"><h3>B.Sc. Critical Care Technology</h3><p>JKKN College of Paramedical Science, Bhavani<br>Year of passing: 2024</p></article>
+<article class="edu-card"><h3>Languages</h3><p>Tamil · English</p></article></div></div></section>
+
+<section class="contact" id="contact"><div class="wrap"><div class="contact-panel"><div><span class="kicker">Contact</span><h2>Let’s connect</h2><p>Open to entry-level opportunities in medical coding and related roles.</p></div>
+<div class="contact-links"><a href="mailto:dharshinisubramaniyan074@gmail.com">✉ dharshinisubramaniyan074@gmail.com</a><a href="tel:+916379890070">☎ +91 6379890070</a><span>⌖ Salem, Tamil Nadu, India</span></div></div></div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> S. Dharshini. All rights reserved.</span><span>Designed as a professional portfolio · Photos: <a href="https://unsplash.com/s/photos/healthcare-professional" target="_blank" rel="noopener">Unsplash</a></span></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('.navlinks a').forEach(a=>a.addEventListener('click',()=>document.getElementById('navlinks').classList.remove('open')));</script>
+</body></html>
